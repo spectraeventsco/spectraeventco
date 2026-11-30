@@ -1,0 +1,742 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root{font-family:Inter,Arial,sans-serif;color:#f6eee5;background:#080609;font-synthesis:none;text-rendering:optimizeLegibility;--gold:#dca84e;--gold2:#f8d98b;--purple:#8f4b9f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:#080609}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+main{overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#17101c 0,#080609 55%)}
+
+.header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 5.5%;position:sticky;top:0;z-index:20;background:#080609eF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0b}
+.brand{display:flex;align-items:center;gap:10px;min-width:180px}
+.brand-mark{font-family:'Cormorant Garamond',serif;font-size:52px;font-style:italic;line-height:.8;color:#d6a8e9;text-shadow:2px 2px 0 #8b5b27}
+.brand b{font:500 19px 'Cormorant Garamond',serif;letter-spacing:2px;display:block}
+.brand small{display:block;font-size:8px;letter-spacing:5px;margin-top:4px}
+.nav{display:flex;gap:36px;align-items:center}
+.nav a{font-size:12px;color:#eee;transition:color .2s}
+.nav a:hover{color:var(--gold2)}
+.header-book,.btn,.ticket-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:30px;border:1px solid var(--gold);padding:12px 23px;font-size:12px;white-space:nowrap}
+.header-book{font-size:11px;padding:10px 20px}
+.header-book:hover,.btn-outline:hover{background:#dca84e16}
+.menu-toggle{display:none;background:none;border:0}
+
+.hero{position:relative;min-height:650px;padding:65px 8% 80px;display:flex;align-items:center;isolation:isolate}
+.hero:before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 70% 40%,#3c2435 0,transparent 42%),linear-gradient(90deg,#09060a 0%,#09060a88 52%,#09060a 100%)}
+.hero-content{width:55%;max-width:620px;text-align:center;position:relative;z-index:2}
+.eyebrow{font-size:9px;letter-spacing:5px;color:#d4c3ce}
+.ornament{color:var(--gold);font-size:12px;letter-spacing:4px;margin:15px 0}
+.hero h1{font:600 clamp(42px,5.2vw,76px)/.88 'Cormorant Garamond',serif;margin:20px 0;color:#f8d99b;text-shadow:0 3px 25px #e4a14c55}
+.hero h1 span{color:#fff1d8}
+.hero-subtitle{font-size:10px;letter-spacing:6px;margin:22px 0 32px}
+.featuring>span{font:12px 'Cormorant Garamond',serif;letter-spacing:3px}
+.featuring h2{font:700 clamp(35px,4.4vw,58px) 'Cormorant Garamond',serif;color:#f2c36e;margin:3px 0}
+.featuring p{font:12px 'Cormorant Garamond',serif;letter-spacing:1px;margin:0}
+.talent{font-size:10px;letter-spacing:2px;margin:22px auto}
+.talent strong{font:900 25px/0.8 Inter,sans-serif;letter-spacing:-1px}
+.hero-actions{display:flex;gap:16px;justify-content:center;margin-top:28px}
+.btn-gold{background:linear-gradient(110deg,#b77a28,#f9d67c,#c68a34);border:0;color:#170d08;font-weight:600;box-shadow:0 5px 25px #dca84e35;transition:filter .2s,box-shadow .2s}
+.btn-gold:hover{filter:brightness(1.08);box-shadow:0 5px 30px #dca84e55;transform:none}
+.btn-outline{background:#08060990;color:#fff;border:1px solid var(--gold)}
+.hero-magician{position:absolute;right:4%;top:5%;bottom:0;width:48%;z-index:1;display:flex;align-items:end;justify-content:center;pointer-events:none}
+.hero-magician img{height:100%;max-height:630px;max-width:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 0 35px #d99d4c25)}
+.curtain{position:absolute;top:0;bottom:0;width:7%;z-index:-1;opacity:.35;background:repeating-linear-gradient(90deg,#3b0715,#10050c 10px,#5b0d22 20px,#10050c 34px)}
+.curtain-left{left:0}
+.curtain-right{right:0}
+.scroll-cue{position:absolute;bottom:18px;left:50%;color:var(--gold);border:1px solid #dca84e;border-radius:50%;width:24px;height:24px;text-align:center}
+
+.section{padding:65px 9%}
+.section-heading{display:flex;align-items:center;justify-content:center;gap:25px;color:var(--gold);margin-bottom:34px}
+.section-heading h2{font:500 20px 'Cormorant Garamond',serif;letter-spacing:5px;color:#f6dfb8;text-align:center}
+.section-heading span{font-size:12px}
+
+.experience-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
+.experience-card{border:1px solid #70437b70;border-radius:12px;background:linear-gradient(145deg,#170e1c,#0a080d);min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 8px;box-shadow:inset 0 0 20px #a35db20a;transition:.25s}
+.experience-card:hover{border-color:#c58bdf;transform:translateY(-4px)}
+.experience-card svg{color:#d7a7d9;width:28px;height:28px;stroke-width:1.3}
+.experience-card p{font:15px/1.2 'Cormorant Garamond',serif;margin:12px 0 0}
+
+/* TICKET SECTION */
+.tickets{display:grid;grid-template-columns:1fr 3fr;gap:30px;align-items:center;position:relative;padding-top:35px;padding-bottom:105px}
+.ticket-intro h2{font:600 38px/.9 'Cormorant Garamond',serif;color:#f1d4a4;margin:0 0 18px}
+.ticket-intro p{font:12px/1.6 'Cormorant Garamond',serif;color:#d2c5c8}
+
+/* All three ticket cards stay at the same height */
+.ticket-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+
+.ticket-card{
+  border:1px solid #654a4c;
+  border-radius:12px;
+  background:linear-gradient(150deg,#171016,#0a080b);
+  text-align:center;
+  padding:24px 15px 20px;
+  position:relative;
+  min-height:240px;
+  height:100%;
+}
+
+/* VVVIP highlighted border without moving the card */
+.ticket-card.featured{
+  border-color:#e4b45d;
+  box-shadow:0 0 24px #e4b45d20,inset 0 0 18px #e4b45d0c;
+  transform:none;
+}
+
+.ticket-icon{color:var(--gold);width:23px}
+.ticket-card h3{font:500 30px 'Cormorant Garamond',serif;margin:5px 0;color:#f5d89c}
+.ticket-card:not(.featured) h3{color:#eee}
+.price{font-size:22px;font-weight:500;margin-bottom:16px}
+.ticket-card ul{list-style:none;padding:0;margin:0;text-align:left;display:grid;gap:10px}
+.ticket-card li{font:11px 'Cormorant Garamond',serif;display:flex;gap:8px;align-items:center}
+.ticket-card li svg{color:var(--gold);flex-shrink:0}
+.ticket-link{display:none;margin-top:18px;font-size:10px;padding:8px 12px}
+
+/* Main booking button */
+.ticket-main-cta{
+  position:absolute;
+  bottom:35px;
+  left:57%;
+  transform:translateX(-50%);
+  min-width:235px;
+  transition:filter .2s,box-shadow .2s;
+}
+
+/* Keep the booking button centered even on hover */
+.ticket-main-cta.btn-gold:hover{
+  transform:translateX(-50%);
+}
+
+.about{display:grid;grid-template-columns:1.15fr 1fr;gap:55px;align-items:center;border-top:1px solid #ffffff12;padding-top:70px}
+.video-card{position:relative;border:1px solid var(--gold);padding:0;border-radius:12px;overflow:hidden;background:#140d13;aspect-ratio:16/9;width:100%;box-shadow:0 0 22px #dca84e15}
+.video-card img{width:100%;height:100%;object-fit:cover;display:block;opacity:.8;transition:.3s}
+.video-card:hover img{opacity:.55;transform:scale(1.03)}
+.play-circle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#f7d88d;background:#08060970}
+.play-circle svg{width:22px}
+.about-copy h2{font:500 35px/1.05 'Cormorant Garamond',serif;margin:17px 0;color:#f4e5ce}
+.about-copy h2 em{font-style:normal;color:#efbd60}
+.about-copy .ornament{margin:10px 0}
+.about-copy p,.magician p{font:14px/1.7 'Cormorant Garamond',serif;color:#d5c8cb;max-width:450px}
+
+.event-strip{margin:0 10% 65px;border:1px solid #9a6c37;border-radius:12px;background:linear-gradient(90deg,#1a1014,#0b080b);display:grid;grid-template-columns:repeat(3,1fr);padding:23px 30px;box-shadow:0 0 20px #dca84e12}
+.event-strip>div{display:flex;align-items:center;justify-content:center;gap:18px;border-right:1px solid #59402e}
+.event-strip>div:last-child{border:0}
+.event-strip svg{color:var(--gold);width:28px;height:28px}
+.event-strip small{display:block;font-size:9px;letter-spacing:2px;margin-bottom:5px}
+.event-strip b{font:500 16px 'Cormorant Garamond',serif;display:block}
+
+.magician{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center;background:linear-gradient(90deg,#120b15,#080609)}
+.magician-image{height:330px;display:flex;justify-content:center}
+.magician-image img{max-height:100%;max-width:100%;object-fit:contain}
+.magician h2{font:600 50px 'Cormorant Garamond',serif;color:#f2c36e;margin:15px 0}
+.magician .btn{margin-top:10px}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #6d4a42;border-radius:8px;background:#160e16}
+
+footer{border-top:1px solid #ffffff15;padding:35px 8%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+footer p{font:italic 14px 'Cormorant Garamond',serif;color:#c5aebf}
+footer>small{font-size:10px;color:#8c7e87}
+
+.video-modal{position:fixed;inset:0;background:#000e;backdrop-filter:blur(8px);z-index:50;display:flex;align-items:center;justify-content:center;padding:5%}
+.video-modal video{width:min(100%,1000px);max-height:85vh;background:#000;border:1px solid #a57b42;border-radius:8px}
+.modal-close{position:absolute;right:25px;top:20px;border:1px solid #c9a15e;border-radius:50%;background:#100b10;padding:10px}
+
+@media(max-width:950px){
+  .nav{gap:18px}
+  .nav a{font-size:11px}
+  .header-book{padding:9px 13px}
+  .hero{
+    min-height:590px;
+    padding-left:5%;
+    padding-right:5%;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    gap:18px;
+  }
+  .hero-content{width:100%;max-width:620px;position:relative;z-index:3}
+  .hero-magician{
+    position:relative;
+    inset:auto;
+    width:min(420px,64vw);
+    height:360px;
+    margin:0 auto;
+    opacity:1;
+    z-index:2;
+  }
+  .hero-magician img{height:100%;max-height:360px}
+  .experience-grid{grid-template-columns:repeat(3,1fr)}
+  .tickets{grid-template-columns:1fr;gap:25px}
+  .ticket-intro{text-align:center}
+  .ticket-intro h2 br{display:none}
+  .ticket-intro p br{display:none}
+  .ticket-main-cta{left:50%}
+  .about{gap:30px}
+  .about-copy h2{font-size:30px}
+}
+
+@media(max-width:650px){
+  .header{height:66px;padding:0 5%}
+  .brand{min-width:0}
+  .brand-mark{font-size:43px}
+  .brand b{font-size:16px}
+  .header-book{display:none}
+  .menu-toggle{display:block;z-index:22}
+  .nav{display:none;position:absolute;top:66px;left:0;right:0;background:#0b080d;padding:22px;flex-direction:column;gap:22px;border-bottom:1px solid #b68b4b}
+  .nav.nav-open{display:flex}
+  .hero{
+    min-height:auto;
+    align-items:center;
+    padding:42px 6% 35px;
+    gap:14px;
+    display:flex;
+    flex-direction:column;
+  }
+  .hero-content{width:100%;max-width:none;order:2}
+  .hero h1{font-size:49px}
+  .hero-magician{
+    width:min(100%, 360px);
+    height:280px;
+    opacity:.9;
+    margin-top:4px;
+    order:1;
+  }
+  .hero-magician img{height:100%;max-height:280px}
+  .hero-content{z-index:3}
+  .hero:before{background:linear-gradient(180deg,#080609 0%,#08060930 55%,#080609 100%)}
+  .hero-actions{flex-wrap:wrap}
+  .section{padding:50px 6%}
+  .section-heading{gap:10px}
+  .section-heading h2{font-size:16px;letter-spacing:2px}
+  .experience-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .experience-card{min-height:120px}
+  .ticket-grid{grid-template-columns:1fr;gap:14px}
+  .ticket-card{min-height:auto;padding:20px;height:auto}
+  .ticket-card.featured{transform:none}
+  .ticket-card ul{max-width:230px;margin:auto}
+  .ticket-link{display:inline-flex}
+  .ticket-main-cta{display:none}
+  .tickets{padding-bottom:50px}
+  .about{grid-template-columns:1fr;gap:25px}
+  .about-copy{text-align:center}
+  .about-copy p{margin:0 auto}
+  .event-strip{margin:0 6% 45px;grid-template-columns:1fr;padding:10px 20px}
+  .event-strip>div{justify-content:flex-start;padding:15px 10px;border-right:0;border-bottom:1px solid #59402e}
+  .event-strip>div:last-child{border-bottom:0}
+  .magician{grid-template-columns:1fr;text-align:center;gap:25px}
+  .magician-image{height:260px}
+  .magician p{margin:0 auto}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .gallery-grid img:last-child{grid-column:span 2;aspect-ratio:16/7}
+  footer{justify-content:center;text-align:center;flex-direction:column}
+  footer .brand{justify-content:center}
+}
+
+/* =========================================
+   SPECTRA - COMPLETE RESPONSIVE IMPROVEMENT
+   ========================================= */
+
+/* Smooth responsive sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.section {
+  padding-left: clamp(18px, 6vw, 90px);
+  padding-right: clamp(18px, 6vw, 90px);
+}
+
+/* TABLET AND SMALL LAPTOP */
+@media (max-width: 850px) {
+
+  /* Navigation */
+  .header {
+    height: 76px;
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+    z-index: 25;
+    color: var(--gold2);
+    padding: 8px;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 25px;
+    background: #100b11;
+    border-bottom: 1px solid var(--gold);
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .nav.nav-open {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .header-book {
+    margin-left: auto;
+    margin-right: 12px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 650px;
+    padding: 65px 5% 50px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 7vw, 65px);
+  }
+
+  .hero-magician {
+    width: 55%;
+    right: 0;
+    opacity: .35;
+  }
+
+  /* Experience */
+  .experience-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Tickets */
+  .tickets {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-bottom: 110px;
+  }
+
+  .ticket-intro {
+    text-align: center;
+  }
+
+  .ticket-intro h2 br,
+  .ticket-intro p br {
+    display: none;
+  }
+
+  .ticket-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ticket-card {
+    min-width: 0;
+    padding: 22px 12px;
+  }
+
+  .ticket-card h3 {
+    font-size: 25px;
+  }
+
+  .ticket-card li {
+    font-size: 10px;
+  }
+
+  .ticket-main-cta {
+    left: 50%;
+  }
+
+  /* About */
+  .about {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-copy {
+    text-align: center;
+  }
+
+  .about-copy p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Magician */
+  .magician {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .magician h2 {
+    font-size: 40px;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    gap: 12px;
+  }
+
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+  .header {
+    height: 66px;
+    padding: 0 5%;
+  }
+
+  .brand-mark {
+    font-size: 43px;
+  }
+
+  .brand b {
+    font-size: 16px;
+  }
+
+  .header-book {
+    display: none;
+  }
+
+  .nav {
+    top: 66px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 720px;
+    padding: 45px 5% 35px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+  }
+
+  .hero h1 {
+    font-size: clamp(39px, 10vw, 52px);
+  }
+
+  .hero-subtitle {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .hero-magician {
+    width: 100%;
+    height: 350px;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    opacity: .45;
+  }
+
+  .hero-magician img {
+    height: 100%;
+    max-height: 350px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-actions .btn {
+    width: min(100%, 260px);
+  }
+
+  /* Section headings */
+  .section {
+    padding: 45px 5%;
+  }
+
+  .section-heading {
+    gap: 8px;
+  }
+
+  .section-heading h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+  }
+
+  /* Experience cards */
+  .experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .experience-card {
+    min-height: 120px;
+    padding: 15px 8px;
+  }
+
+  /* Ticket cards */
+  .tickets {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-bottom: 45px;
+  }
+
+  .ticket-intro h2 {
+    font-size: 36px;
+  }
+
+  .ticket-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ticket-card {
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 25px 20px;
+  }
+
+  .ticket-card h3 {
+    font-size: 30px;
+  }
+
+  .ticket-card li {
+    font-size: 12px;
+  }
+
+  .ticket-card ul {
+    max-width: 250px;
+    margin: auto;
+  }
+
+  .ticket-link {
+    display: inline-flex;
+  }
+
+  .ticket-main-cta {
+    display: none;
+  }
+
+  /* About */
+  .about {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-copy h2 {
+    font-size: 30px;
+  }
+
+  .about-copy p {
+    font-size: 14px;
+  }
+
+  /* Event details */
+  .event-strip {
+    margin: 0 5% 45px;
+    grid-template-columns: 1fr;
+    padding: 12px 20px;
+  }
+
+  .event-strip > div {
+    justify-content: flex-start;
+    padding: 16px 5px;
+    border-right: 0;
+    border-bottom: 1px solid #59402e;
+  }
+
+  .event-strip > div:last-child {
+    border-bottom: 0;
+  }
+
+  /* Magician */
+  .magician {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .magician-image {
+    height: 260px;
+  }
+
+  .magician h2 {
+    font-size: 40px;
+  }
+
+  .magician p {
+    margin: auto;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gallery-grid img:last-child {
+    grid-column: span 2;
+    aspect-ratio: 16/7;
+  }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+  }
+
+  footer .brand {
+    justify-content: center;
+  }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero {
+    min-height: 680px;
+  }
+
+  .ticket-card {
+    padding: 20px 14px;
+  }
+
+  .section-heading h2 {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .experience-card p {
+    font-size: 13px;
+  }
+
+  .magician h2 {
+    font-size: 34px;
+  }
+
+  .header .brand b {
+    font-size: 14px;
+  }
+}
+
+/* FIX TICKET SECTION MOBILE WIDTH */
+
+@media (max-width: 650px) {
+
+  .tickets {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 40px 18px !important;
+    overflow: hidden;
+  }
+
+  .ticket-intro {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .ticket-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 18px;
+    min-width: 0 !important;
+  }
+
+  .ticket-card {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 25px 20px !important;
+    transform: none !important;
+  }
+
+  .ticket-card.featured {
+    transform: none !important;
+  }
+
+  .ticket-card ul {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+
+  .ticket-card li {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+  }
+
+  .ticket-link {
+    display: inline-flex !important;
+  }
+
+  .ticket-main-cta {
+    display: none !important;
+  }
+}
+@media (max-width: 650px) {
+  .tickets .ticket-intro {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    text-align: center !important;
+    padding: 0 !important;
+    margin: 0 0 25px 0 !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+
+  .tickets .ticket-intro h2,
+  .tickets .ticket-intro h3,
+  .tickets .ticket-intro p {
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    text-align: center !important;
+  }
+
+  .tickets,
+  .ticket-grid,
+  .ticket-card {
+    min-width: 0 !important;
+  }
+}
+    
